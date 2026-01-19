@@ -1,0 +1,16 @@
+/control/verbose 1
+/run/verbose 1
+#/process/em/verbose 0
+/run/initialize
+
+/gps/particle e-
+/gps/ene/type Mono
+/gps/ene/mono 5000 MeV
+/gps/pos/type Plane
+/gps/pos/shape Rectangle
+/gps/pos/halfx 15. mm
+/gps/pos/halfy 7.5 mm
+/gps/pos/centre 0. 0. -327. cm
+/gps/direction 0 0 1
+
+/run/beamOn 10000

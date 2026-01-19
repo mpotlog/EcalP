@@ -1,0 +1,6 @@
+/control/verbose 1
+/run/verbose 1
+#/process/em/verbose 0
+/run/initialize
+
+/run/beamOn 1
